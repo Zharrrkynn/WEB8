@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CityPulse — Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="../../assets/logo.png" alt="logo" class="logo">
+        <span class="brand-text">CityPulse</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main class="container py-4">
+
+<div class="row align-items-center hero">
+  <div class="col-md-6">
+    <h1>CityPulse </h1>
+    <p class="lead">A responsive multi-page demo following assignment requirements. Uses Bootstrap grid and custom CSS. Interactive components included.</p>
+    <a class="btn btn-outline-light me-2" href="projects.html">View Projects</a>
+    <a class="btn btn-light" data-bs-toggle="modal" href="#introModal">Quick Intro</a>
+  </div>
+  <div class="col-md-6">
+    <!-- Carousel -->
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="../../assets/logo.png" class="d-block w-100" alt="slide1">
+        </div>
+        <div class="carousel-item">
+            <img src="../../assets/slide2.avif" class="d-block w-100" alt="slide2">
+        </div>
+        <div class="carousel-item">
+            <img src="../../assets/slide3.webp" class="d-block w-100" alt="slide3">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="introModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content bg-white text-dark">
+      <div class="modal-header">
+        <h5 class="modal-title">Project Intro</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>This modal demonstrates Bootstrap's modal used for introductions or confirmations. It's part of the interactive features required.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline-dark" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</main>
+<footer class="site-footer bg-dark text-white py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <div>© 2025 CityPulse. All rights reserved.</div>
+        <div class="contact-sm">Email: info@citypulse.com | Phone: +7 (775) 286-6313</div>
+    </div>
+</footer>
+<script src="../../js/main.js"></script>
+</body>
+</html>
